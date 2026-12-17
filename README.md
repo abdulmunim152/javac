@@ -19,6 +19,7 @@ javac hello.java
 java hello
 10. Exit the container:
 exit
+
 (2) Custom Docker Image
 1. Create folder, enter it, and open VS Code (run one line at a time):
 mkdir my-docker-app
@@ -42,6 +43,7 @@ Bullet To rebuild & restart after editing index.html:
 docker build -t my-docker-app .
 docker rm -f myweb
 docker run -d -p 8080:80 --name myweb my-docker-app:latest
+
 (3) Push Image to Docker Hub
 1. Verify whether the container is running:
 docker ps
@@ -52,9 +54,11 @@ docker login
 docker tag my-docker-app abdulmunim152/my-docker-app
 4. Push the image to Docker Hub:
 docker push abdulmunim152/my-docker-app
+
 Cleanup Commands
 docker ps -a              (Lists all containers)
 docker stop <container-id>
 docker rm <container-id>
 docker images             (Lists all images)
 docker rmi <image-name>
+
